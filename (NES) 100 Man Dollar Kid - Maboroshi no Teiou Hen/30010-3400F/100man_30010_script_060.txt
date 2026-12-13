@@ -1,0 +1,19 @@
+//GAME NAME:		
+
+//BLOCK #060 NAME:		Dialogue Block 60 (POINTER_RELATIVE)
+
+//POINTER #0 @ $306AC - STRING #0 @ $32ED9
+
+#W16($306AC)
+3にんめの ねるそん・ろっくふおーどは[FE]
+じぶんじしんが いつも[FE]
+かんぺきでなくてはならない おとこだ！[FF]
+
+
+//POINTER #1 @ $306AE - STRING #1 @ $32F15
+
+#W16($306AE)
+わたしは がかの[FE]
+びーず・えどもんどだ！[FE]
+なにごとも どりょくが かんじんだよ！[FF]
+

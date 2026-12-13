@@ -1,0 +1,19 @@
+//GAME NAME:		
+
+//BLOCK #002 NAME:		Dialogue Block 02 (POINTER_RELATIVE)
+
+//POINTER #0 @ $3058A - STRING #0 @ $30AC9
+
+#W16($3058A)
+わたしも ざ・まんには[FE]
+あったことがない…[FE]
+だが さいきん かれは[FE]
+ごうかきゃくせんを かったそうだ！[FF]
+
+
+//POINTER #1 @ $3058C - STRING #1 @ $30B03
+
+#W16($3058C)
+かじの・すたーだすとへ[FE]
+ようこそ！[FF]
+

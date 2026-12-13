@@ -1,0 +1,18 @@
+//GAME NAME:		
+
+//BLOCK #007 NAME:		Dialogue Block 07 (POINTER_RELATIVE)
+
+//POINTER #0 @ $305A3 - STRING #0 @ $30E50
+
+#W16($305A3)
+にゅーよーくじゃ ふねで[FE]
+ぎゃんぶる・ぱーてぃーを[FE]
+ひらいているそうだ！[FF]
+
+
+//POINTER #1 @ $305A5 - STRING #1 @ $30E7B
+
+#W16($305A5)
+わたしは でくろ・はういん！[FE]
+あかいしにがみだ！[FF]
+

@@ -1,0 +1,18 @@
+//GAME NAME:		
+
+//BLOCK #040 NAME:		Dialogue Block 40 (POINTER_RELATIVE)
+
+//POINTER #0 @ $30648 - STRING #0 @ $324EC
+
+#W16($30648)
+でんせつのぎゃんぶらーと[FE]
+よばれるかたは…[FE]
+いまは いんたいされたとか……[FF]
+
+
+//POINTER #1 @ $3064A - STRING #1 @ $32516
+
+#W16($3064A)
+なんしーともうします…[FE]
+よろしく！[FF]
+

@@ -1,0 +1,18 @@
+//GAME NAME:		
+
+//BLOCK #009 NAME:		Dialogue Block 09 (POINTER_RELATIVE)
+
+//POINTER #0 @ $305AD - STRING #0 @ $30FD3
+
+#W16($305AD)
+あなたの こきょうに[FE]
+やみのかじのが あるはずよ！[FE]
+くせものがおおいから きをつけて！[FF]
+
+
+//POINTER #1 @ $305AF - STRING #1 @ $31003
+
+#W16($305AF)
+あら！？ かわいいこね！[FE]
+おなまえは？[FF]
+

@@ -1,0 +1,19 @@
+//GAME NAME:		
+
+//BLOCK #026 NAME:		Dialogue Block 26 (POINTER_RELATIVE)
+
+//POINTER #0 @ $30602 - STRING #0 @ $31D98
+
+#W16($30602)
+でんせつのでぃーらーへの[FE]
+ちょうせんけんは…1りゅうの[FE]
+ぎゃんぶらーにしか あたえられない！[FF]
+
+
+//POINTER #1 @ $30604 - STRING #1 @ $31DCB
+
+#W16($30604)
+へっ！ くう……[FE]
+どうだ？[FE]
+おめえも いっぱい やらねえか？[FF]
+

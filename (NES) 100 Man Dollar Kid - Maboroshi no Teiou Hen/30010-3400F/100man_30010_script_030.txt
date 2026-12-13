@@ -1,0 +1,18 @@
+//GAME NAME:		
+
+//BLOCK #030 NAME:		Dialogue Block 30 (POINTER_RELATIVE)
+
+//POINTER #0 @ $30616 - STRING #0 @ $32077
+
+#W16($30616)
+るーれっとのほんばは もなこ！[FE]
+とくに かじの・ぱれすの[FE]
+でぃーらーたちは ちょう1りゅう！[FF]
+
+
+//POINTER #1 @ $30618 - STRING #1 @ $320AA
+
+#W16($30618)
+わたしのなは まりーん！[FE]
+ふえありー・まりーんと よんでね！[FF]
+

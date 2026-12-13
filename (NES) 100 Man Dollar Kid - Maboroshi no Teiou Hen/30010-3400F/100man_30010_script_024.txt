@@ -1,0 +1,19 @@
+//GAME NAME:		
+
+//BLOCK #024 NAME:		Dialogue Block 24 (POINTER_RELATIVE)
+
+//POINTER #0 @ $305F8 - STRING #0 @ $31BDF
+
+#W16($305F8)
+わん・おぶ・さうざんど！[FE]
+かれの でんせつの1ばんだいは[FE]
+かじの・ぱれすにある！[FF]
+
+
+//POINTER #1 @ $305FA - STRING #1 @ $31C10
+
+#W16($305FA)
+ここは しの2ばんだい！[FE]
+わたしにかてば…[FE]
+そのいみを おしえてやる！[FF]
+

@@ -1,0 +1,17 @@
+//GAME NAME:		
+
+//BLOCK #005 NAME:		Dialogue Block 05 (POINTER_RELATIVE)
+
+//POINTER #0 @ $30599 - STRING #0 @ $30D02
+
+#W16($30599)
+うらのぽーかーせんしゅけんへの[FE]
+しゅつじょうを みとめる！[FF]
+
+
+//POINTER #1 @ $3059B - STRING #1 @ $30D22
+
+#W16($3059B)
+わたしのなは ぐらんつ・しゅみっと！[FE]
+よく おぼえておけ！[FF]
+

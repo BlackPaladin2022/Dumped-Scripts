@@ -1,0 +1,18 @@
+//GAME NAME:		
+
+//BLOCK #029 NAME:		Dialogue Block 29 (POINTER_RELATIVE)
+
+//POINTER #0 @ $30611 - STRING #0 @ $31FCC
+
+#W16($30611)
+でんせつのでぃーらーに かたねば[FE]
+まぼろしのていおうとは[FE]
+たいせんできないらしい！[FF]
+
+
+//POINTER #1 @ $30613 - STRING #1 @ $31FFB
+
+#W16($30613)
+おれのなは じゃっく・まーろん！[FE]
+よろしくな！[FF]
+

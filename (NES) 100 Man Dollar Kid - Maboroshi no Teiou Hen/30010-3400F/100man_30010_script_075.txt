@@ -1,0 +1,19 @@
+//GAME NAME:		
+
+//BLOCK #075 NAME:		Dialogue Block 75 (POINTER_RELATIVE)
+
+//POINTER #0 @ $306F7 - STRING #0 @ $336EE
+
+#W16($306F7)
+ぐれん・まくれがーという おとこ…[FE]
+なんでも あいてのこころを[FE]
+すべて よみとおしてしまうらしい！[FF]
+
+
+//POINTER #1 @ $306F9 - STRING #1 @ $33724
+
+#W16($306F9)
+うらのぽーかーせんしゅけん！[FE]
+ことしは[FE]
+このかじので ひらかれる！[FF]
+

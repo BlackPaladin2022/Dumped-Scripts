@@ -1,0 +1,19 @@
+//GAME NAME:		
+
+//BLOCK #014 NAME:		Dialogue Block 14 (POINTER_RELATIVE)
+
+//POINTER #0 @ $305C6 - STRING #0 @ $313E1
+
+#W16($305C6)
+4まいのごーれでん・かーどを[FE]
+あつめろ！[FE]
+これは ていおうから おまえへの[FE]
+ちょうせんなのじゃ！[FF]
+
+
+//POINTER #1 @ $305C8 - STRING #1 @ $31416
+
+#W16($305C8)
+ぼうず！[FE]
+どっから きたんじゃ？[FF]
+

@@ -1,0 +1,19 @@
+//GAME NAME:		
+
+//BLOCK #064 NAME:		Dialogue Block 64 (POINTER_RELATIVE)
+
+//POINTER #0 @ $306C0 - STRING #0 @ $33108
+
+#W16($306C0)
+ことしのぽーかー・ちゃんぷは[FE]
+きみだってね！[FE]
+まずは ゆうしょう おめでとう！[FF]
+
+
+//POINTER #1 @ $306C2 - STRING #1 @ $33135
+
+#W16($306C2)
+まぼろしのていおうは[FE]
+いだいなかただ！[FE]
+われわれには とうてい はがたたない！[FF]
+

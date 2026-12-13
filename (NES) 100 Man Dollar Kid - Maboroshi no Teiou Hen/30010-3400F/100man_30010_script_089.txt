@@ -1,0 +1,24 @@
+//GAME NAME:		
+
+//BLOCK #089 NAME:		Dialogue Block 89 (POINTER_RELATIVE)
+
+//POINTER #0 @ $307AB - STRING #0 @ $3156B
+
+#W16($307AB)
+おじさんの てーぶるは[FE]
+かけきんが たかいんだよ！[FF]
+
+
+//POINTER #1 @ $307AF - STRING #1 @ $31614
+
+#W16($307AF)
+ここは 1りゅうの ぎゃんぶらーが[FE]
+つかう てーぶるなのだよ！[FF]
+
+
+//POINTER #2 @ $307B3 - STRING #2 @ $316EA
+
+#W16($307B3)
+ざんねんだったな……[FE]
+きょうは もう おしまいだ！[FF]
+

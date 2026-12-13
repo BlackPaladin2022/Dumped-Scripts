@@ -1,0 +1,17 @@
+//GAME NAME:		
+
+//BLOCK #003 NAME:		Dialogue Block 03 (POINTER_RELATIVE)
+
+//POINTER #0 @ $3058F - STRING #0 @ $30B8D
+
+#W16($3058F)
+あと ふたり！[FE]
+がんばれ ないすぼーい！[FF]
+
+
+//POINTER #1 @ $30591 - STRING #1 @ $30BA5
+
+#W16($30591)
+わたしは ぐれん・まくれがー！[FE]
+ぜんべい・ちゃんぷだ！[FF]
+

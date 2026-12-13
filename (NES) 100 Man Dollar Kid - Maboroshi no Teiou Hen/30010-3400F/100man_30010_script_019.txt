@@ -1,0 +1,18 @@
+//GAME NAME:		
+
+//BLOCK #019 NAME:		Dialogue Block 19 (POINTER_RELATIVE)
+
+//POINTER #0 @ $305DF - STRING #0 @ $317B5
+
+#W16($305DF)
+ぶらっくじゃっくのかみは[FE]
+こんせいきさいきょうの でぃーらー！[FF]
+
+
+//POINTER #1 @ $305E1 - STRING #1 @ $317D8
+
+#W16($305E1)
+どうしたの？ ぼうや…[FE]
+こんな じかんに…[FE]
+おこられても しらないわよ……[FF]
+

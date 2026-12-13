@@ -1,0 +1,17 @@
+//GAME NAME:		
+
+//BLOCK #041 NAME:		Dialogue Block 41 (POINTER_RELATIVE)
+
+//POINTER #0 @ $3064D - STRING #0 @ $32553
+
+#W16($3064D)
+ざ・まんのほんとうのなは…[FE]
+ぱとりっく・まくなます！[FF]
+
+
+//POINTER #1 @ $3064F - STRING #1 @ $32570
+
+#W16($3064F)
+このふねは ざ・まんと[FE]
+よばれる あのかたのもの…[FF]
+

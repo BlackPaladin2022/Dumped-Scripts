@@ -1,0 +1,19 @@
+//GAME NAME:		
+
+//BLOCK #063 NAME:		Dialogue Block 63 (POINTER_RELATIVE)
+
+//POINTER #0 @ $306BB - STRING #0 @ $33071
+
+#W16($306BB)
+どくたーのひっしょうほうは[FE]
+にかいどうに やぶられたはずだ！[FE]
+だのに なぜ……？[FF]
+
+
+//POINTER #1 @ $306BD - STRING #1 @ $330A1
+
+#W16($306BD)
+ぶらっくじゃっくの 3まいめの[FE]
+けつだん！ これが げーむを[FE]
+さゆうする おおきな ようそ！[FF]
+

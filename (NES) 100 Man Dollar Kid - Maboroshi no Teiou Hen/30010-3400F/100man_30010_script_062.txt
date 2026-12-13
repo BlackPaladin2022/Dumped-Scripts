@@ -1,0 +1,20 @@
+//GAME NAME:		
+
+//BLOCK #062 NAME:		Dialogue Block 62 (POINTER_RELATIVE)
+
+//POINTER #0 @ $306B6 - STRING #0 @ $32FE3
+
+#W16($306B6)
+やみのかじのは[FE]
+じんじゃのけいだい！[FE]
+まつられている かみは…[FE]
+ぎゃんぶるのかみ！[FF]
+
+
+//POINTER #1 @ $306B8 - STRING #1 @ $33013
+
+#W16($306B8)
+るーれっとってのはなあ…[FE]
+1てんがけにこそ[FE]
+おもしろみがあるってもんだぜ！[FF]
+

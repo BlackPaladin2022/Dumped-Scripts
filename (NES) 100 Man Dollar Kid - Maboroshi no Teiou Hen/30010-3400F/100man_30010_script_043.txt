@@ -1,0 +1,18 @@
+//GAME NAME:		
+
+//BLOCK #043 NAME:		Dialogue Block 43 (POINTER_RELATIVE)
+
+//POINTER #0 @ $30657 - STRING #0 @ $32626
+
+#W16($30657)
+おめでとうございます！[FE]
+ぽーかー・ちゃんぷ！[FE]
+あなたは にっぽんの めいよですわ！[FF]
+
+
+//POINTER #1 @ $30659 - STRING #1 @ $32657
+
+#W16($30659)
+しずかちゃんでーす！ あなたは[FE]
+しょうねん・ぎゃんぶらー？[FF]
+

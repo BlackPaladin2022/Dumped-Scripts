@@ -1,0 +1,19 @@
+//GAME NAME:		
+
+//BLOCK #082 NAME:		Dialogue Block 82 (POINTER_RELATIVE)
+
+//POINTER #0 @ $3071A - STRING #0 @ $33A73
+
+#W16($3071A)
+きみのすべての のうりょくと[FE]
+じょうねつをもって[FE]
+すすんでいきなさい！[FE]
+ごーるは ちかいですよ！[FF]
+
+
+//POINTER #1 @ $3071C - STRING #1 @ $33AA9
+
+#W16($3071C)
+うみを みていると…[FE]
+こころが あらわれます…[FF]
+

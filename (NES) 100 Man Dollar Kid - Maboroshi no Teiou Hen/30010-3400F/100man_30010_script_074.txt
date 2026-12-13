@@ -1,0 +1,19 @@
+//GAME NAME:		
+
+//BLOCK #074 NAME:		Dialogue Block 74 (POINTER_RELATIVE)
+
+//POINTER #0 @ $306F2 - STRING #0 @ $33638
+
+#W16($306F2)
+ざ・まんに あいにいくのね？[FE]
+いちどだけ みたことがあるけど…[FE]
+ただのおじいさんよ！[FF]
+
+
+//POINTER #1 @ $306F4 - STRING #1 @ $3366A
+
+#W16($306F4)
+まぼろしのていおうですって？[FE]
+そういえば…やみのかじので[FE]
+きいたことがあるわ！[FF]
+

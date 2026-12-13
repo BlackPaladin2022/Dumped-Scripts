@@ -1,0 +1,21 @@
+//GAME NAME:		
+
+//BLOCK #042 NAME:		Dialogue Block 42 (POINTER_RELATIVE)
+
+//POINTER #0 @ $30652 - STRING #0 @ $325AE
+
+#W16($30652)
+DR LEEさまから[FE]
+めっせーじを あずかってます！[FE]
+…………[FE]
+……………NEXT YOU……………[FE]
+………つぎは おまえをころす！………[FF]
+
+
+//POINTER #1 @ $30654 - STRING #1 @ $325F7
+
+#W16($30654)
+せんとじゅのーごうの[FE]
+ぎゃんぶる・ぱーてぃーへ[FE]
+ようこそ！[FF]
+

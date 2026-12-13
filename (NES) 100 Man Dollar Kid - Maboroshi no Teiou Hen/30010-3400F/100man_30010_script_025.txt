@@ -1,0 +1,19 @@
+//GAME NAME:		
+
+//BLOCK #025 NAME:		Dialogue Block 25 (POINTER_RELATIVE)
+
+//POINTER #0 @ $305FD - STRING #0 @ $31CB5
+
+#W16($305FD)
+わん・おぶ・さうざんどさまが[FE]
+おまちかねだ！ でんせつのわざを[FE]
+はいけんするがいい！[FF]
+
+
+//POINTER #1 @ $305FF - STRING #1 @ $31CE8
+
+#W16($305FF)
+かじののでぃーらーともなれば[FE]
+ねらっために たまを いれるのは[FE]
+かんたんなこと…[FF]
+

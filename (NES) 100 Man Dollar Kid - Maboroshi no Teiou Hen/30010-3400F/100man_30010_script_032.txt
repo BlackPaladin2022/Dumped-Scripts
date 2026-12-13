@@ -1,0 +1,16 @@
+//GAME NAME:		
+
+//BLOCK #032 NAME:		Dialogue Block 32 (POINTER_RELATIVE)
+
+//POINTER #0 @ $30620 - STRING #0 @ $3219A
+
+#W16($30620)
+まぼろしのていおうさまが おまちじゃ……[FF]
+
+
+//POINTER #1 @ $30622 - STRING #1 @ $321B2
+
+#W16($30622)
+ここは やみのかじの……[FE]
+こどものくるところではない！[FF]
+

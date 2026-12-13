@@ -1,0 +1,18 @@
+//GAME NAME:		
+
+//BLOCK #085 NAME:		Dialogue Block 85 (POINTER_RELATIVE)
+
+//POINTER #0 @ $30729 - STRING #0 @ $33BDB
+
+#W16($30729)
+なんやて！？ どくたー・りーと[FE]
+たたかうてー！？ あんた あほちゃうか？[FE]
+ぱーになっても しらへんで！[FF]
+
+
+//POINTER #1 @ $3072B - STRING #1 @ $33C12
+
+#W16($3072B)
+なんや このがきが！[FE]
+こんなとこ うろうろ しよってからに！[FF]
+

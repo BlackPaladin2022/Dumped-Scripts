@@ -1,0 +1,16 @@
+//GAME NAME:		
+
+//BLOCK #016 NAME:		Dialogue Block 16 (POINTER_RELATIVE)
+
+//POINTER #0 @ $305D0 - STRING #0 @ $31589
+
+#W16($305D0)
+Ç‘ÇÁÇ¡Ç≠Ç∂Ç·Ç¡Ç≠ÇÃÇ©Ç›ÅI[FE]
+Ç∫Ç§Ç∑Ç… Ç†Ç¢Ç»Ç≥Ç¢ÅI[FF]
+
+
+//POINTER #1 @ $305D2 - STRING #1 @ $315A5
+
+#W16($305D2)
+Ç¢ÇÁÇ¡ÇµÇ·Ç¢Ç‹ÇπÅc[FF]
+

@@ -1,0 +1,18 @@
+//GAME NAME:		
+
+//BLOCK #068 NAME:		Dialogue Block 68 (POINTER_RELATIVE)
+
+//POINTER #0 @ $306D4 - STRING #0 @ $3332E
+
+#W16($306D4)
+かれは ますたー・おぶ・どらごんと[FE]
+よばれ…ぽーかーなかまに[FE]
+そんけいされている！[FF]
+
+
+//POINTER #1 @ $306D6 - STRING #1 @ $3335D
+
+#W16($306D6)
+わたしは あおいばら…ろーずど・ぶるー！[FE]
+るーれっとのでぃーらーだ！[FF]
+

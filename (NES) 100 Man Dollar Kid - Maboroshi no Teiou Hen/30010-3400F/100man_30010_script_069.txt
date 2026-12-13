@@ -1,0 +1,18 @@
+//GAME NAME:		
+
+//BLOCK #069 NAME:		Dialogue Block 69 (POINTER_RELATIVE)
+
+//POINTER #0 @ $306D9 - STRING #0 @ $333B9
+
+#W16($306D9)
+まぼろしのていおうは[FE]
+にっぽんにいる！[FF]
+
+
+//POINTER #1 @ $306DB - STRING #1 @ $333CF
+
+#W16($306DB)
+いいことを おしえてやろう！[FE]
+まぼろしのていおうなんて…[FE]
+でたらめさ！[FF]
+

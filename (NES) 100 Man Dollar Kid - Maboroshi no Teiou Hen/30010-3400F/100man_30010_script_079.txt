@@ -1,0 +1,19 @@
+//GAME NAME:		
+
+//BLOCK #079 NAME:		Dialogue Block 79 (POINTER_RELATIVE)
+
+//POINTER #0 @ $3070B - STRING #0 @ $3390B
+
+#W16($3070B)
+ひっしょうほうは そんざいする！[FE]
+それをしれば どんなものでも[FE]
+しょうぶにかてる！[FF]
+
+
+//POINTER #1 @ $3070D - STRING #1 @ $3393A
+
+#W16($3070D)
+きみ！[FE]
+あんけーとはがきは[FE]
+かならず おくってくれよ！[FF]
+

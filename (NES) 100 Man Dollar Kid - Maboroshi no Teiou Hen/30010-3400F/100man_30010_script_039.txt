@@ -1,0 +1,18 @@
+//GAME NAME:		
+
+//BLOCK #039 NAME:		Dialogue Block 39 (POINTER_RELATIVE)
+
+//POINTER #0 @ $30643 - STRING #0 @ $32480
+
+#W16($30643)
+どらごんのおじいちゃんなら…[FE]
+らすべがすじゃない？[FF]
+
+
+//POINTER #1 @ $30645 - STRING #1 @ $324A0
+
+#W16($30645)
+もなこへ ようこそ！ あなたも[FE]
+ぽーかーせんしゅけんに[FE]
+しゅつじょうしますか？[FF]
+

@@ -1,0 +1,19 @@
+//GAME NAME:		
+
+//BLOCK #080 NAME:		Dialogue Block 80 (POINTER_RELATIVE)
+
+//POINTER #0 @ $30710 - STRING #0 @ $3398F
+
+#W16($30710)
+ひっしょうほうを しり[FE]
+しんでいったものは…[FE]
+あくまに たましいを うったのだ！[FF]
+
+
+//POINTER #1 @ $30712 - STRING #1 @ $339BA
+
+#W16($30712)
+ざ・まんは[FE]
+ぎゃんぶるのてんさい！[FE]
+きみには とても むりなあいてだ！[FF]
+

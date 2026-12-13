@@ -1,0 +1,20 @@
+//GAME NAME:		
+
+//BLOCK #022 NAME:		Dialogue Block 22 (POINTER_RELATIVE)
+
+//POINTER #0 @ $305EE - STRING #0 @ $31A23
+
+#W16($305EE)
+ぶらっくじゃっくのかみを たおさねば[FE]
+ごーるでん・かーどは[FE]
+もらえないはず！[FF]
+
+
+//POINTER #1 @ $305F0 - STRING #1 @ $31A51
+
+#W16($305F0)
+でぃーらーには 16いかなら…[FE]
+ぜったい もう1まい[FE]
+ひかなくてはいけないという[FE]
+るーるがあるんですよ！[FF]
+

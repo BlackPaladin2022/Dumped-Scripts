@@ -1,0 +1,19 @@
+//GAME NAME:		
+
+//BLOCK #044 NAME:		Dialogue Block 44 (POINTER_RELATIVE)
+
+//POINTER #0 @ $3065C - STRING #0 @ $3267D
+
+#W16($3065C)
+ぜんしん くろずくめ…[FE]
+いようなふんいきで[FE]
+このかじのに あらわれた…[FE]
+あれが どくたー・りー？[FF]
+
+
+//POINTER #1 @ $3065E - STRING #1 @ $326B4
+
+#W16($3065E)
+ぱめらさまの しのせっぷんが[FE]
+あなたを くるわせるでしょう……[FF]
+

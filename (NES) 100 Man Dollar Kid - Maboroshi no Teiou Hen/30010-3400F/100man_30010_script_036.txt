@@ -1,0 +1,18 @@
+//GAME NAME:		
+
+//BLOCK #036 NAME:		Dialogue Block 36 (POINTER_RELATIVE)
+
+//POINTER #0 @ $30634 - STRING #0 @ $3236E
+
+#W16($30634)
+ほんもののぎゃんぶらーに[FE]
+なりたいのなら…[FE]
+ぶらっくじゃっくのかみを たおすことね！[FF]
+
+
+//POINTER #1 @ $30636 - STRING #1 @ $3239D
+
+#W16($30636)
+みほといっしょに…[FE]
+すろっと・ましんやらない？[FF]
+

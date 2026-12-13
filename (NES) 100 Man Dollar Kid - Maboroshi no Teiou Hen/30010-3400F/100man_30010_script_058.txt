@@ -1,0 +1,19 @@
+//GAME NAME:		
+
+//BLOCK #058 NAME:		Dialogue Block 58 (POINTER_RELATIVE)
+
+//POINTER #0 @ $306A2 - STRING #0 @ $32D8F
+
+#W16($306A2)
+おめでとう！ ぽーかー・ちゃんぷ！[FE]
+きみなら まぼろしのていおうにも[FE]
+きっと かてるさ！[FF]
+
+
+//POINTER #1 @ $306A4 - STRING #1 @ $32DC0
+
+#W16($306A4)
+かじの・ぱれすは[FE]
+かわいいばにーが おおいから[FE]
+すきだな…[FF]
+

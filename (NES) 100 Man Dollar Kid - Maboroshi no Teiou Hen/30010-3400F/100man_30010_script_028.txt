@@ -1,0 +1,19 @@
+//GAME NAME:		
+
+//BLOCK #028 NAME:		Dialogue Block 28 (POINTER_RELATIVE)
+
+//POINTER #0 @ $3060C - STRING #0 @ $31F42
+
+#W16($3060C)
+3にんの でんせつのぎゃんぶらー！[FE]
+そのひとりは…[FE]
+でんせつのわざをもつ おとこ！[FF]
+
+
+//POINTER #1 @ $3060E - STRING #1 @ $31F71
+
+#W16($3060E)
+るーれっとばんじょうの[FE]
+すうじのはいれつを[FE]
+よく みておけ！[FF]
+

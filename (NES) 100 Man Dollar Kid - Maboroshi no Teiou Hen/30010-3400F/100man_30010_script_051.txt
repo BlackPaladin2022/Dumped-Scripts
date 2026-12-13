@@ -1,0 +1,19 @@
+//GAME NAME:		
+
+//BLOCK #051 NAME:		Dialogue Block 51 (POINTER_RELATIVE)
+
+//POINTER #0 @ $3067F - STRING #0 @ $32A0B
+
+#W16($3067F)
+かえってきた ぐんじんしょうぎ[FE]
+なんやそれ！？[FE]
+1がつ はつばい よろしく！[FF]
+
+
+//POINTER #1 @ $30681 - STRING #1 @ $32A37
+
+#W16($30681)
+4まいの おうごんのかーどが[FE]
+4にんの さいきょうぎゃんぶらーに[FE]
+てわたされたそうだ！[FF]
+

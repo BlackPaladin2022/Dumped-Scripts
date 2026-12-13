@@ -1,0 +1,17 @@
+//GAME NAME:		
+
+//BLOCK #001 NAME:		Dialogue Block 01 (POINTER_RELATIVE)
+
+//POINTER #0 @ $30585 - STRING #0 @ $30A04
+
+#W16($30585)
+ふはいしんわをもつ おとこ[FE]
+かれが さいごのあいてだ！[FF]
+
+
+//POINTER #1 @ $30587 - STRING #1 @ $30A23
+
+#W16($30587)
+きみは にっぽんじんだろ？[FE]
+ひろし・にかいどうを しってるか？[FF]
+

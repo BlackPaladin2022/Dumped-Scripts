@@ -1,0 +1,32 @@
+//GAME NAME:		
+
+//BLOCK #088 NAME:		Dialogue Block 88 (POINTER_RELATIVE)
+
+//POINTER #0 @ $3079A - STRING #0 @ $311C2
+
+#W16($3079A)
+ふふふ このわたしが[FE]
+だれなのか[FE]
+しらぬらしいな[FE]
+……………きえうせろ！[FF]
+
+
+//POINTER #1 @ $3079E - STRING #1 @ $312DA
+
+#W16($3079E)
+え？ きみ ぎゃんぶるなんて[FE]
+やるのかい？ おどろきだな！[FF]
+
+
+//POINTER #2 @ $307A2 - STRING #2 @ $313D3
+
+#W16($307A2)
+ふふふ いずれ またな…[FF]
+
+
+//POINTER #3 @ $307A6 - STRING #3 @ $31328
+
+#W16($307A6)
+も でてみるかね？[FE]
+ぽーかーせんしゅけんに！[FF]
+

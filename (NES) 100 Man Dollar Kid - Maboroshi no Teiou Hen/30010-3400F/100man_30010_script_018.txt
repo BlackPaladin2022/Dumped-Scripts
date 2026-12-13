@@ -1,0 +1,18 @@
+//GAME NAME:		
+
+//BLOCK #018 NAME:		Dialogue Block 18 (POINTER_RELATIVE)
+
+//POINTER #0 @ $305DA - STRING #0 @ $31707
+
+#W16($305DA)
+さそりのいちげき……すこーぴおん！[FE]
+やつが まぼろしのていおうでは[FE]
+ないのか？[FF]
+
+
+//POINTER #1 @ $305DC - STRING #1 @ $31734
+
+#W16($305DC)
+つうじょうはいとう[FE]
+2、5ばいで やってみねえか！[FF]
+

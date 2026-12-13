@@ -1,0 +1,18 @@
+//GAME NAME:		
+
+//BLOCK #046 NAME:		Dialogue Block 46 (POINTER_RELATIVE)
+
+//POINTER #0 @ $30666 - STRING #0 @ $3277E
+
+#W16($30666)
+ここは どくたー・りーさまの[FE]
+おへやです…[FF]
+
+
+//POINTER #1 @ $30668 - STRING #1 @ $32796
+
+#W16($30668)
+あああーん！[FE]
+ゆきちゃん つかれちゃったよー！[FE]
+さぼってよーっと！[FF]
+

@@ -1,0 +1,19 @@
+//GAME NAME:		
+
+//BLOCK #076 NAME:		Dialogue Block 76 (POINTER_RELATIVE)
+
+//POINTER #0 @ $306FC - STRING #0 @ $33773
+
+#W16($306FC)
+ざ・まんというなの…[FE]
+しろいひげの ろうじんが[FE]
+あなたのことを たずねていたわ！[FF]
+
+
+//POINTER #1 @ $306FE - STRING #1 @ $337A1
+
+#W16($306FE)
+うらのぽーかーせんしゅけんでの[FE]
+もくひょうは…[FE]
+4にんのぎゃんぶらーに かちぬくこと！[FF]
+

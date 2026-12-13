@@ -1,0 +1,18 @@
+//GAME NAME:		
+
+//BLOCK #056 NAME:		Dialogue Block 56 (POINTER_RELATIVE)
+
+//POINTER #0 @ $30698 - STRING #0 @ $32C9A
+
+#W16($30698)
+ばくだいな きんがくを[FE]
+いっきにかけて たたく！[FE]
+これが びっくまんのせんぽうだ！[FF]
+
+
+//POINTER #1 @ $3069A - STRING #1 @ $32CCB
+
+#W16($3069A)
+ふはいしんわのおとこ！[FE]
+かれも 4にんのうちの ひとりだ！[FF]
+

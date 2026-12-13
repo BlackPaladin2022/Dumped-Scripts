@@ -1,0 +1,18 @@
+//GAME NAME:		
+
+//BLOCK #055 NAME:		Dialogue Block 55 (POINTER_RELATIVE)
+
+//POINTER #0 @ $30693 - STRING #0 @ $32C2E
+
+#W16($30693)
+はーとのかーどは[FE]
+ざ・まんの しんぼるさ！[FF]
+
+
+//POINTER #1 @ $30695 - STRING #1 @ $32C47
+
+#W16($30695)
+ぼくは せいぎのみかた！[FE]
+きみが ゆうしょうできたら…[FE]
+いいこと おしえてあげる！[FF]
+

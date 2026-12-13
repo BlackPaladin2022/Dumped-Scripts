@@ -1,0 +1,20 @@
+//GAME NAME:		
+
+//BLOCK #012 NAME:		Dialogue Block 12 (POINTER_RELATIVE)
+
+//POINTER #0 @ $305BC - STRING #0 @ $311E9
+
+#W16($305BC)
+どくたー・りーが あらたなる[FE]
+ひっしょうほうを つくりだした！[FE]
+…………[FE]
+すぺーどのごーるでん・かーどは[FE]
+どくたーのてに…[FF]
+
+
+//POINTER #1 @ $305BE - STRING #1 @ $31230
+
+#W16($305BE)
+やあ！ こんにちは！[FE]
+いいてんきだね！[FF]
+

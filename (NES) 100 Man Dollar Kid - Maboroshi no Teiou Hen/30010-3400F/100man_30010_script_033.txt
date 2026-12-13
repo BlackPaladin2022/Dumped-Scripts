@@ -1,0 +1,19 @@
+//GAME NAME:		
+
+//BLOCK #033 NAME:		Dialogue Block 33 (POINTER_RELATIVE)
+
+//POINTER #0 @ $30625 - STRING #0 @ $321F0
+
+#W16($30625)
+あなたのくにの かじのには[FE]
+あかいしにがみが でるとか…[FE]
+ゆいちゃん こわい！[FF]
+
+
+//POINTER #1 @ $30627 - STRING #1 @ $3221C
+
+#W16($30627)
+らすべがすへ ようこそ！[FE]
+おいしい かくてるは[FE]
+いかがですか？[FF]
+

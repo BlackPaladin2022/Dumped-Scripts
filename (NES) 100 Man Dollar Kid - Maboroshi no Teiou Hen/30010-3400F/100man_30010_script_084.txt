@@ -1,0 +1,18 @@
+//GAME NAME:		
+
+//BLOCK #084 NAME:		Dialogue Block 84 (POINTER_RELATIVE)
+
+//POINTER #0 @ $30724 - STRING #0 @ $33B7E
+
+#W16($30724)
+とうとう ここまできましたね[FE]
+ぼっちゃん！ いよいよ[FE]
+くらいまっくす ですよ！[FF]
+
+
+//POINTER #1 @ $30726 - STRING #1 @ $33BA9
+
+#W16($30726)
+わたくし…うまれも…そだちも…[FE]
+にっぽんです！[FF]
+

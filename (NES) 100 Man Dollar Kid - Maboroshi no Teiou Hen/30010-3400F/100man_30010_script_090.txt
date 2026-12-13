@@ -1,0 +1,18 @@
+//GAME NAME:		
+
+//BLOCK #090 NAME:		Dialogue Block 90 (POINTER_RELATIVE)
+
+//POINTER #0 @ $307BA - STRING #0 @ $31A08
+
+#W16($307BA)
+Ç—ÇÒÇπÇÒÇ∆ÇÃ ÇÀÇ¶ÇøÇ·ÇÒÇÃÇ∆Ç±ÇÎÇ≈[FE]
+Ç‚Ç¡ÇƒÇ´Ç»ÅI[FF]
+
+
+//POINTER #1 @ $307BF - STRING #1 @ $31BBF
+
+#W16($307BF)
+ÇÌÇÈÇ¢Ç» Ç⁄Ç§Ç∏Åc[FE]
+Ç±ÇÃÇæÇ¢ÇÕ[FE]
+Ç±ÇÌÇÍÇƒÇ¢ÇÈÇÊÇ§Ç∂Ç·Åc[FF]
+

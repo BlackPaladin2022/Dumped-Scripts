@@ -1,0 +1,19 @@
+//GAME NAME:		
+
+//BLOCK #070 NAME:		Dialogue Block 70 (POINTER_RELATIVE)
+
+//POINTER #0 @ $306DE - STRING #0 @ $33424
+
+#W16($306DE)
+どらごん！[FE]
+ほんみょうは だれもしらない……[FE]
+もしや……！[FF]
+
+
+//POINTER #1 @ $306E0 - STRING #1 @ $33445
+
+#W16($306E0)
+ぼうや！ ぎゃんぶるは[FE]
+しんけんしょうぶだ！[FE]
+わるいおとなには きをつけなさい！[FF]
+

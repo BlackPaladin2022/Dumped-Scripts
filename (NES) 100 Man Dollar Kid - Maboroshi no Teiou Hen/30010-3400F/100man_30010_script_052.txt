@@ -1,0 +1,18 @@
+//GAME NAME:		
+
+//BLOCK #052 NAME:		Dialogue Block 52 (POINTER_RELATIVE)
+
+//POINTER #0 @ $30684 - STRING #0 @ $32A9F
+
+#W16($30684)
+みごとに 4まいのかーどが[FE]
+そろったら…ぎゃんぶるのかみと[FE]
+たたかうけんりが あたえられる！[FF]
+
+
+//POINTER #1 @ $30686 - STRING #1 @ $32AD4
+
+#W16($30686)
+めりー・くりすます！[FE]
+あれ？ きみは だれかに にてるね！[FF]
+

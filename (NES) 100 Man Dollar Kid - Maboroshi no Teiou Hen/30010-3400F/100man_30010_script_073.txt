@@ -1,0 +1,20 @@
+//GAME NAME:		
+
+//BLOCK #073 NAME:		Dialogue Block 73 (POINTER_RELATIVE)
+
+//POINTER #0 @ $306ED - STRING #0 @ $3359F
+
+#W16($306ED)
+どこのかじのでも[FE]
+おおもうけできる おおいりだいが[FE]
+1だいは あるものだ！[FE]
+やるきがあるなら さがしてみな！[FF]
+
+
+//POINTER #1 @ $306EF - STRING #1 @ $335E0
+
+#W16($306EF)
+いっておくが…[FE]
+4にんの ごーるでん・ぎゃんぶらーを[FE]
+あなどるな！[FF]
+

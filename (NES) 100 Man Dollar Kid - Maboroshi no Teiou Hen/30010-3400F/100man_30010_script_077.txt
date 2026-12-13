@@ -1,0 +1,19 @@
+//GAME NAME:		
+
+//BLOCK #077 NAME:		Dialogue Block 77 (POINTER_RELATIVE)
+
+//POINTER #0 @ $30701 - STRING #0 @ $337F1
+
+#W16($30701)
+きみの たずねびとは[FE]
+このちにいる！[FF]
+
+
+//POINTER #1 @ $30703 - STRING #1 @ $33806
+
+#W16($30703)
+あらうんだー らいのえどせる…[FE]
+きみは こきょうを はなれ[FE]
+ふたたび たびだつが…[FE]
+やがて もどることになろう……[FF]
+

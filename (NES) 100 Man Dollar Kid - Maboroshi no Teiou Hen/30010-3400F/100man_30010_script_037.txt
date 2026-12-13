@@ -1,0 +1,20 @@
+//GAME NAME:		
+
+//BLOCK #037 NAME:		Dialogue Block 37 (POINTER_RELATIVE)
+
+//POINTER #0 @ $30639 - STRING #0 @ $323CC
+
+#W16($30639)
+ぶらっくじゃっくのかみさまの[FE]
+たたかいかたって…[FE]
+ぎゃんぶるに かつことではなくて…[FE]
+ぎゃんぶらーに[FE]
+かつことなんだって！[FF]
+
+
+//POINTER #1 @ $3063B - STRING #1 @ $32412
+
+#W16($3063B)
+のりこは あなたの[FE]
+けんとうを いのってます！[FF]
+

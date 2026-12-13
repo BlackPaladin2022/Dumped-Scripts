@@ -1,0 +1,18 @@
+//GAME NAME:		
+
+//BLOCK #013 NAME:		Dialogue Block 13 (POINTER_RELATIVE)
+
+//POINTER #0 @ $305C1 - STRING #0 @ $312FC
+
+#W16($305C1)
+ざ・まんについて しりたいなら[FE]
+らすべがすのていおうに[FE]
+ききなさい…[FF]
+
+
+//POINTER #1 @ $305C3 - STRING #1 @ $31322
+
+#W16($305C3)
+ふふふ きみも でてみるかね？[FE]
+ぽーかーせんしゅけんに！[FF]
+

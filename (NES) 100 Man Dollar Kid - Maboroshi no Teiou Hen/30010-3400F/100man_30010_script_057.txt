@@ -1,0 +1,19 @@
+//GAME NAME:		
+
+//BLOCK #057 NAME:		Dialogue Block 57 (POINTER_RELATIVE)
+
+//POINTER #0 @ $3069D - STRING #0 @ $32D10
+
+#W16($3069D)
+さいごのあいては びっくまん！[FE]
+かれは おうごんにかがやく[FE]
+1まいのかーどを もっているという！[FF]
+
+
+//POINTER #1 @ $3069F - STRING #1 @ $32D46
+
+#W16($3069F)
+もし びっくまんが あいてなら…[FE]
+いくらきみでも[FE]
+かつことは ふかのうだ！[FF]
+

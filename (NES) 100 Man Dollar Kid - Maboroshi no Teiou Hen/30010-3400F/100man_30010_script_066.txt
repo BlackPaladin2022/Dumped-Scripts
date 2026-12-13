@@ -1,0 +1,18 @@
+//GAME NAME:		
+
+//BLOCK #066 NAME:		Dialogue Block 66 (POINTER_RELATIVE)
+
+//POINTER #0 @ $306CA - STRING #0 @ $33229
+
+#W16($306CA)
+ろーら・るくせんぶるぐという[FE]
+じょせいに あってみなさい！[FF]
+
+
+//POINTER #1 @ $306CC - STRING #1 @ $3324A
+
+#W16($306CC)
+まぼろしのていおうは おそろしい！[FE]
+あったことはないが……[FE]
+とにかく おそろしい！[FF]
+

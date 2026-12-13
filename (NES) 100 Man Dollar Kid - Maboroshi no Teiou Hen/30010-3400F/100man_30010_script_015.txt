@@ -1,0 +1,19 @@
+//GAME NAME:		
+
+//BLOCK #015 NAME:		Dialogue Block 15 (POINTER_RELATIVE)
+
+//POINTER #0 @ $305CB - STRING #0 @ $314BA
+
+#W16($305CB)
+でんせつのぎゃんぶらー[FE]
+ますたー・おぶ・どらごんに[FE]
+あいなさい！[FF]
+
+
+//POINTER #1 @ $305CD - STRING #1 @ $314E1
+
+#W16($305CD)
+ぼうや…[FE]
+ここは こどもが[FE]
+くるところではないよ…[FF]
+

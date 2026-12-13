@@ -1,0 +1,20 @@
+//GAME NAME:		
+
+//BLOCK #072 NAME:		Dialogue Block 72 (POINTER_RELATIVE)
+
+//POINTER #0 @ $306E8 - STRING #0 @ $33518
+
+#W16($306E8)
+どらごん か？[FE]
+びっくまん か？[FE]
+まぼろしのていおうは[FE]
+いったい だれなんだ？[FF]
+
+
+//POINTER #1 @ $306EA - STRING #1 @ $33546
+
+#W16($306EA)
+まぼろしのていおうに[FE]
+あいたければ…4まいの[FE]
+ごーるでん・かーどを あつめな！[FF]
+

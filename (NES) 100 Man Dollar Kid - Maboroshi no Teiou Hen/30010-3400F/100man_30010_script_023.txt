@@ -1,0 +1,19 @@
+//GAME NAME:		
+
+//BLOCK #023 NAME:		Dialogue Block 23 (POINTER_RELATIVE)
+
+//POINTER #0 @ $305F3 - STRING #0 @ $31B02
+
+#W16($305F3)
+さあ はやく！[FE]
+どらごんに[FE]
+ちょうせんしてみなさい！[FF]
+
+
+//POINTER #1 @ $305F5 - STRING #1 @ $31B1F
+
+#W16($305F5)
+ぼうず！ すまんが…[FE]
+すこし れんしゅう させてもらえんかのお…[FE]
+もうろくしてもて よう なげんわい！[FF]
+

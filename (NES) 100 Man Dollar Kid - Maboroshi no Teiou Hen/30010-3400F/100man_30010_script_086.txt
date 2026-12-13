@@ -1,0 +1,20 @@
+//GAME NAME:		
+
+//BLOCK #086 NAME:		Dialogue Block 86 (POINTER_RELATIVE)
+
+//POINTER #0 @ $3072E - STRING #0 @ $33C50
+
+#W16($3072E)
+きのう…どくたーりーと[FE]
+たいせんしたひとが[FE]
+しんじゃった…[FE]
+WHO IS BAD？[FF]
+
+
+//POINTER #1 @ $30730 - STRING #1 @ $33C7D
+
+#W16($30730)
+ぼくは じゃぱんが だいすき！[FE]
+このかじのにも こっそりくるんだ！[FE]
+あおー！[FF]
+

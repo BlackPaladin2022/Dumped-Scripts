@@ -1,0 +1,21 @@
+//GAME NAME:		
+
+//BLOCK #035 NAME:		Dialogue Block 35 (POINTER_RELATIVE)
+
+//POINTER #0 @ $3062F - STRING #0 @ $3230A
+
+#W16($3062F)
+どらごん！[FE]
+ぜうす！[FE]
+さうざんど！[FE]
+3にんの[FE]
+でんせつのぎゃんぶらーの[FE]
+なまえよ！[FF]
+
+
+//POINTER #1 @ $30631 - STRING #1 @ $3233C
+
+#W16($30631)
+ようこそ かじの・ぱれすへ！[FE]
+ようこが ごあんないします！[FF]
+

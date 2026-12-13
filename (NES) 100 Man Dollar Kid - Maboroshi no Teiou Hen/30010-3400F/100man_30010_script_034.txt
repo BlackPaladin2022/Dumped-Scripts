@@ -1,0 +1,19 @@
+//GAME NAME:		
+
+//BLOCK #034 NAME:		Dialogue Block 34 (POINTER_RELATIVE)
+
+//POINTER #0 @ $3062A - STRING #0 @ $32276
+
+#W16($3062A)
+このかじのの おーなーも[FE]
+らすべがすのていおうと[FE]
+よばれているのよ！[FF]
+
+
+//POINTER #1 @ $3062C - STRING #1 @ $3229D
+
+#W16($3062C)
+つよいあいてを やっつければ…[FE]
+ゆうめいになれるし…[FE]
+じょうほうも あつまるのよ！[FF]
+

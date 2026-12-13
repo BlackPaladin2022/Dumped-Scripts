@@ -1,0 +1,20 @@
+//GAME NAME:		
+
+//BLOCK #065 NAME:		Dialogue Block 65 (POINTER_RELATIVE)
+
+//POINTER #0 @ $306C5 - STRING #0 @ $3318D
+
+#W16($306C5)
+うらのぽーかーせんしゅけんとは…[FE]
+4にんのえらばれた[FE]
+ぎゃんぶらーとの しとうだ！[FE]
+いきてはかえれまい……[FF]
+
+
+//POINTER #1 @ $306C7 - STRING #1 @ $331C8
+
+#W16($306C7)
+ここは やみのかじの！[FE]
+これまで なんにんのにんげんが[FE]
+ここで しんでいったろうか……[FF]
+

@@ -1,0 +1,19 @@
+//GAME NAME:		
+
+//BLOCK #081 NAME:		Dialogue Block 81 (POINTER_RELATIVE)
+
+//POINTER #0 @ $30715 - STRING #0 @ $33A0A
+
+#W16($30715)
+ひっしょうほうを やぶれば…[FE]
+すぺーどのかーどが[FE]
+てにはいるんだって？[FF]
+
+
+//POINTER #1 @ $30717 - STRING #1 @ $33A35
+
+#W16($30717)
+どきっ！ ぼ ぼくは きみなんか[FE]
+しらないよ！[FE]
+さ さいならー！[FF]
+

@@ -1,0 +1,20 @@
+//GAME NAME:		
+
+//BLOCK #067 NAME:		Dialogue Block 67 (POINTER_RELATIVE)
+
+//POINTER #0 @ $306CF - STRING #0 @ $33298
+
+#W16($306CF)
+どらごんの つよさのひみつは[FE]
+どんな くきょうに[FE]
+おいこまれようとも[FE]
+けっして みだれないことだ！[FF]
+
+
+//POINTER #1 @ $306D1 - STRING #1 @ $332CF
+
+#W16($306D1)
+でぃーらーといえども にんげんだ！[FE]
+たしょうのくせは あるもの…[FE]
+くちぐせを ききわけることだな！[FF]
+

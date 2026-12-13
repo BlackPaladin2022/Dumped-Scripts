@@ -1,0 +1,21 @@
+//GAME NAME:		
+
+//BLOCK #000 NAME:		Dialogue Block 00 (POINTER_RELATIVE)
+
+//POINTER #0 @ $30580 - STRING #0 @ $30901
+
+#W16($30580)
+わたしは あのかたのもとで[FE]
+しつじを しているもの…[FE]
+……………[FE]
+わたしは ざ・まんの[FE]
+かげむしゃ なのです！[FF]
+
+
+//POINTER #1 @ $30582 - STRING #1 @ $3093E
+
+#W16($30582)
+この ふねのなは[FE]
+せんとじゅのーごー！[FE]
+あなたも どうか よいたびを…[FF]
+

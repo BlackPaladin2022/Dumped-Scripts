@@ -1,0 +1,18 @@
+//GAME NAME:		
+
+//BLOCK #038 NAME:		Dialogue Block 38 (POINTER_RELATIVE)
+
+//POINTER #0 @ $3063E - STRING #0 @ $32430
+
+#W16($3063E)
+ざ・まん？[FE]
+さあ…しらねえな！[FE]
+ねんれい こくせき いっさいふめいだぜ！[FF]
+
+
+//POINTER #1 @ $30640 - STRING #1 @ $32458
+
+#W16($30640)
+なんだ てめえは！[FE]
+いかさねえ つら してんな！[FF]
+

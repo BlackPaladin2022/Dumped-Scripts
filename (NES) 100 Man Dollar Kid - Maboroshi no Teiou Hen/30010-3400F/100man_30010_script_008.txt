@@ -1,0 +1,22 @@
+//GAME NAME:		
+
+//BLOCK #008 NAME:		Dialogue Block 08 (POINTER_RELATIVE)
+
+//POINTER #0 @ $305A8 - STRING #0 @ $30EFD
+
+#W16($305A8)
+おうごんのかーど……4にんの[FE]
+せんし……[FE]
+………ふるいやかた………[FE]
+ふくめんのおとこ………！[FE]
+…………すべては……[FE]
+まぼろし………[FF]
+
+
+//POINTER #1 @ $305AA - STRING #1 @ $30F43
+
+#W16($305AA)
+ぼうや！ あなたには[FE]
+あんうんが たちこめているわ！[FE]
+きをつけることね…[FF]
+

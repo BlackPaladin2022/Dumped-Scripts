@@ -1,0 +1,19 @@
+//GAME NAME:		
+
+//BLOCK #061 NAME:		Dialogue Block 61 (POINTER_RELATIVE)
+
+//POINTER #0 @ $306B1 - STRING #0 @ $32F72
+
+#W16($306B1)
+きみのようなこどもが[FE]
+あの まくれがーを やぶるとは[FE]
+おどろいたな！[FF]
+
+
+//POINTER #1 @ $306B3 - STRING #1 @ $32F9A
+
+#W16($306B3)
+わたしは おーけすとらのしきしゃ…[FE]
+でびっど・まるえるです！[FE]
+よろしく！[FF]
+

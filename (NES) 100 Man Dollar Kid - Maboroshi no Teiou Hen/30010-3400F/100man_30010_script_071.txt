@@ -1,0 +1,19 @@
+//GAME NAME:		
+
+//BLOCK #071 NAME:		Dialogue Block 71 (POINTER_RELATIVE)
+
+//POINTER #0 @ $306E3 - STRING #0 @ $334A1
+
+#W16($306E3)
+ざ・まん か？[FE]
+どくたー・りー か？[FE]
+どちらかが[FE]
+まぼろしのていおうだ！[FF]
+
+
+//POINTER #1 @ $306E5 - STRING #1 @ $334CC
+
+#W16($306E5)
+やみのかじのから[FE]
+いきてでられると おもうなよ！[FF]
+

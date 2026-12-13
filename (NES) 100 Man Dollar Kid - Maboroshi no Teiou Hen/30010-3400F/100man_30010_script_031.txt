@@ -1,0 +1,18 @@
+//GAME NAME:		
+
+//BLOCK #031 NAME:		Dialogue Block 31 (POINTER_RELATIVE)
+
+//POINTER #0 @ $3061B - STRING #0 @ $32141
+
+#W16($3061B)
+こ これは……しのかーど！[FE]
+ふ ふきつじゃ……[FE]
+ぼうや きをつけなされ！[FF]
+
+
+//POINTER #1 @ $3061D - STRING #1 @ $32169
+
+#W16($3061D)
+ぼうや……[FE]
+たろっとうらないを していかんか？[FF]
+

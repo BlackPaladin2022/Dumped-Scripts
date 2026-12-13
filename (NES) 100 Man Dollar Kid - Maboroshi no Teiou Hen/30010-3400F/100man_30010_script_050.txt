@@ -1,0 +1,18 @@
+//GAME NAME:		
+
+//BLOCK #050 NAME:		Dialogue Block 50 (POINTER_RELATIVE)
+
+//POINTER #0 @ $3067A - STRING #0 @ $3297F
+
+#W16($3067A)
+ぼーい がんばれよ！ きみなら[FE]
+4まいのごーるでん・かーどを[FE]
+あつめられそうな きがするよ！[FF]
+
+
+//POINTER #1 @ $3067C - STRING #1 @ $329B5
+
+#W16($3067C)
+おかねのないときは やっぱり[FE]
+すろっと・ましんにかぎるね！[FF]
+

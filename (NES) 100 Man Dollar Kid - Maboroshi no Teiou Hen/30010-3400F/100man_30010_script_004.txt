@@ -1,0 +1,17 @@
+//GAME NAME:		
+
+//BLOCK #004 NAME:		Dialogue Block 04 (POINTER_RELATIVE)
+
+//POINTER #0 @ $30594 - STRING #0 @ $30C62
+
+#W16($30594)
+せんしゅけん…ふたりめは[FE]
+かみのめをもつ おとこ！[FF]
+
+
+//POINTER #1 @ $30596 - STRING #1 @ $30C7C
+
+#W16($30596)
+わたしは びる・らっくまん！[FE]
+きみは かみを しんじるか？[FF]
+
