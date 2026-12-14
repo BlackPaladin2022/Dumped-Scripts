@@ -1,0 +1,10 @@
+//GAME NAME:		
+
+//BLOCK #002 NAME:		Dialogue Block 2492C-2492D (POINTER_RELATIVE)
+
+//POINTER #0 @ $2492C - STRING #0 @ $20E14
+
+#W16($2492C)
+ごきげん いかがですか？ たもりんです！[FE]
+さっそく げーむを はじめても いいかな？[FF]
+

@@ -1,0 +1,9 @@
+//GAME NAME:		
+
+//BLOCK #017 NAME:		Dialogue Block 24FA5-24FA6 (POINTER_RELATIVE)
+
+//POINTER #0 @ $24FA5 - STRING #0 @ $20F8E
+
+#W16($24FA5)
+Ç¢Ç‹ÇÃ Ç±Ç‹ÇÒÇ«ÇÕ Ç‹ÇøÇ™Ç¡Çƒ Ç¢Ç‹Ç∑ÅI[FF]
+

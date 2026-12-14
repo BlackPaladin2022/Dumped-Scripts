@@ -1,0 +1,9 @@
+//GAME NAME:		
+
+//BLOCK #004 NAME:		Dialogue Block 24904-24905 (POINTER_RELATIVE)
+
+//POINTER #0 @ $24904 - STRING #0 @ $20E7A
+
+#W16($24904)
+このばばあが でぃーらーを つとめますじゃ………よろしいかな？ きゃくじん………[FF]
+

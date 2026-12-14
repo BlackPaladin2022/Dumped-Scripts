@@ -1,0 +1,10 @@
+//GAME NAME:		
+
+//BLOCK #012 NAME:		Dialogue Block 2543A-2543B (POINTER_RELATIVE)
+
+//POINTER #0 @ $2543A - STRING #0 @ $20F46
+
+#W16($2543A)
+ええがげんにせんか！ このがき！[FE]
+さきに すすまへんやないか！ どあほ！[FF]
+

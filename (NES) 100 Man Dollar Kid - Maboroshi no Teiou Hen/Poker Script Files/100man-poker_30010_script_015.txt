@@ -1,0 +1,9 @@
+//GAME NAME:		
+
+//BLOCK #015 NAME:		Dialogue Block 2569B-2569C (POINTER_RELATIVE)
+
+//POINTER #0 @ $2569B - STRING #0 @ $20F82
+
+#W16($2569B)
+ÇµÇÂÇ§Ç‘Ç≥ÇÍÇ‹Ç∑Ç©ÅH[FF]
+

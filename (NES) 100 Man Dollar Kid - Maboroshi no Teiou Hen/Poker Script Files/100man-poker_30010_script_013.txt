@@ -1,0 +1,9 @@
+//GAME NAME:		
+
+//BLOCK #013 NAME:		Dialogue Block 25716-25717 (POINTER_RELATIVE)
+
+//POINTER #0 @ $25716 - STRING #0 @ $20F6F
+
+#W16($25716)
+‚©‚¯‚«‚ñ‚ª [FF]
+

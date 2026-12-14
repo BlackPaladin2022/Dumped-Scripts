@@ -1,0 +1,10 @@
+//GAME NAME:		
+
+//BLOCK #000 NAME:		Dialogue Block 2491C-2491D (POINTER_RELATIVE)
+
+//POINTER #0 @ $2491C - STRING #0 @ $20DBE
+
+#W16($2491C)
+はーい！ まどんなでーす！ あたいが[FE]
+でぃーらを やってあげるね！ うっふーん…[FF]
+

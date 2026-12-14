@@ -1,0 +1,10 @@
+//GAME NAME:		
+
+//BLOCK #003 NAME:		Dialogue Block 24934-24935 (POINTER_RELATIVE)
+
+//POINTER #0 @ $24934 - STRING #0 @ $20E46
+
+#W16($24934)
+ども ども…でぃーらーかいの かざみどり…[FE]
+ろん・やすです！ では はじめましょうか…[FF]
+

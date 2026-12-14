@@ -1,0 +1,10 @@
+//GAME NAME:		
+
+//BLOCK #001 NAME:		Dialogue Block 24924-24925 (POINTER_RELATIVE)
+
+//POINTER #0 @ $24924 - STRING #0 @ $20DEC
+
+#W16($24924)
+どもー！ みすたー・しげです！[FE]
+ほっとな げーむを きたいしてますよ！[FF]
+
